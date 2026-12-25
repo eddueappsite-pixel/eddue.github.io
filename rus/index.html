@@ -1,13 +1,55 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>edDue — календарь для репетиторов</title>
-<meta name="description" content="edDue помогает репетиторам и тренерам планировать занятия, управлять клиентами и платежами — всё в одном приложении." />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>edDue — календарь для репетиторов, учёт занятий и оплат на iPhone</title>
+<meta name="description" content="Планируйте занятия, отмечайте посещаемость, проверяйте долги и остатки по абонементам. Скачайте edDue для репетиторов и тренеров бесплатно на iPhone.">
+<link rel="canonical" href="https://www.eddue.app/rus/">
+<meta property="og:url" content="https://www.eddue.app/rus/">
+<meta property="og:title" content="edDue — календарь для репетиторов, учёт занятий и оплат на iPhone">
+<meta property="og:description" content="Планируйте занятия, отмечайте посещаемость, проверяйте долги и остатки по абонементам. Скачайте edDue для репетиторов и тренеров бесплатно на iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="edDue">
+<meta property="og:image" content="https://www.eddue.app/fullscreenrus.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/eddueicon.png">
+<link rel="stylesheet" href="/site.css">
+<link rel="alternate" hreflang="en" href="https://www.eddue.app/">
+<link rel="alternate" hreflang="ru" href="https://www.eddue.app/rus/">
+<link rel="alternate" hreflang="x-default" href="https://www.eddue.app/">
 
-  <!-- Yandex.Metrika counter -->
+<link rel="icon" href="/eddueicon.png">
+<meta name="theme-color" content="#09122a">
+<script type="application/ld+json">{
+  "name": "edDue",
+  "url": "https://www.eddue.app/rus/",
+  "description": "Планируйте занятия, отмечайте посещаемость, проверяйте долги и остатки по абонементам. Скачайте edDue для репетиторов и тренеров бесплатно на iPhone.",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "iOS",
+  "downloadUrl": "https://apps.apple.com/app/id6469512576",
+  "image": "https://www.eddue.app/eddueicon.png",
+  "featureList": [
+    "Составьте расписание",
+    "Проверьте, кто должен",
+    "Следите за абонементами",
+    "Отметьте посещаемость",
+    "Посчитайте доход",
+    "Отправьте отчёт родителям"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "RUB",
+    "description": "Бесплатная загрузка со встроенными покупками"
+  },
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "@id": "https://www.eddue.app/#app"
+}</script>
+<!-- Yandex.Metrika counter -->
 <script type="text/javascript">
+    if (location.protocol === "https:") {
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
@@ -16,198 +58,64 @@
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=109109381', 'ym');
 
     ym(109109381, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    }
 </script>
-<noscript><div><img src="https://mc.yandex.ru/watch/109109381" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
 
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" href="/eddueicon.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-
-<meta property="og:type" content="website" />
-<meta property="og:title" content="edDue — календарь для репетиторов" />
-<meta property="og:description" content="Назначайте занятия, ведите абонементы и оплаты, отмечайте посещаемость и формируйте отчёты в edDue." />
-
-<style>
-  :root{--bg:#0b1220;--fg:#e6eef7;--muted:#9db0c7;--brand:#386090;--card:rgba(255,255,255,.03);--border:rgba(255,255,255,.09);--accent:#ffca28;--accent-fg:#0b1220}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial;background:var(--bg);color:var(--fg)}
-  a{color:inherit;text-decoration:none}
-
-  .topbar{background:linear-gradient(0deg, rgba(255,255,255,.06), rgba(255,255,255,.06)), var(--brand);color:#ffffff;position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(0,0,0,.15);box-shadow:0 2px 0 rgba(0,0,0,.08)}
-  .topbar-inner{max-width:1040px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:800}
-  .brand img{width:28px;height:28px;border-radius:6px;display:block}
-  .menu{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
-  .menu a{padding:8px 10px;border-radius:8px;font-weight:600;opacity:.98}
-  .menu a:hover{background:rgba(255,255,255,.18)}
-
-  .lang{position:relative}
-  .lang-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;border:0;background:transparent;color:inherit;font-weight:700;cursor:pointer}
-  .lang-btn:hover{background:rgba(255,255,255,.18)}
-  .globe{width:18px;height:18px;color:inherit}
-  .lang-menu{position:absolute;right:0;top:calc(100% + 8px);background:#0b1220;color:var(--fg);border:1px solid var(--border);border-radius:10px;min-width:160px;padding:6px;display:none}
-  .lang-menu a{display:block;padding:8px 10px;border-radius:8px}
-  .lang-menu a:hover{background:rgba(255,255,255,.06)}
-  .lang[data-open="true"] .lang-menu{display:block}
-
-  .wrap{max-width:1040px;margin:0 auto;padding:22px 16px}
-  h1{margin:18px 0 8px;font-size:clamp(28px,4vw,44px)}
-
-  .sect{margin:28px 0;padding:18px;border:1px solid var(--border);border-radius:14px;background:var(--card)}
-  .sect h2{margin:0 0 14px;font-size:clamp(26px,3.2vw,34px);color:var(--fg);letter-spacing:.2px}
-
-  p{margin:10px 0;color:#dbe7f3}
-
-  /* HERO Кнопки */
-  .hero-btns {
-    margin-top: 24px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between; /* Распределяет элементы по краям */
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .store-badge{display:inline-flex;align-items:center;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:#101a30;height:48px}
-  .store-badge img{display:block;height:100%}
-
-  .btn-subscribe {
-    background: var(--accent);
-    color: var(--accent-fg);
-    padding: 0 24px;
-    border-radius: 12px;
-    font-weight: 800;
-    height: 48px;
-    display: inline-flex;
-    align-items: center;
-    box-shadow: 0 4px 15px rgba(255, 202, 40, 0.2);
-    transition: transform 0.2s, opacity 0.2s;
-    text-transform: uppercase;
-    font-size: 14px;
-    letter-spacing: 0.5px;
-  }
-  .btn-subscribe:hover {
-    transform: translateY(-2px);
-    opacity: 0.95;
-    box-shadow: 0 6px 20px rgba(255, 202, 40, 0.3);
-  }
-
-  .hero{display:flex;align-items:center;gap:16px}
-  .hero-logo img{width:96px;height:96px;border-radius:20px;border:1px solid var(--border);background:#0a0f1e;display:block}
-  .hero-text{flex:1}
-  @media (max-width:720px){ 
-    .hero{flex-direction:column;align-items:flex-start} 
-    .hero-btns { justify-content: flex-start; } /* На мобилках в ряд */
-  }
-
-  .features{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-  @media (max-width:900px){ .features{grid-template-columns:1fr} }
-  .feature h3{margin:0 0 6px;font-size:19px}
-  .fx{display:flex;align-items:flex-start;gap:10px}
-  .emoji{font-size:22px;line-height:1.1}
-
-  .fullshot img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border);background:#0a0f1e;display:block}
-
-  footer{margin:32px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  footer a{color:inherit;text-decoration:underline}
-</style>
 </head>
-<body>
-
-  <div class="topbar" role="navigation" aria-label="Основное меню">
-    <div class="topbar-inner">
-      <a class="brand" href="/rus/">
-        <img src="/eddueicon.png" alt="Иконка приложения edDue" />
-        <span>edDue</span>
-      </a>
-      <nav class="menu">
-        <a href="https://apps.apple.com/in/app/eddue-calendar-for-tutors/id6469512576" rel="noopener">Скачать</a>
-        <a href="/rus/instructions.html">Инструкция пользователя</a>
-        <a href="https://t.me/eddueapp" rel="noopener">Новости</a>
-        <a href="mailto:eddue.app@gmail.com">Контакты</a>
-        <div class="lang" id="lang">
-          <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Язык">
-            <svg class="globe" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
-              <path d="M2 12h20M12 2c3.5 3.5 3.5 16.5 0 20M12 2c-3.5 3.5-3.5 16.5 0 20" stroke="currentColor" stroke-width="2"/>
-            </svg>
-            <span>РУ</span>
-          </button>
-          <div class="lang-menu" role="menu" aria-label="Выберите язык">
-            <a href="/" role="menuitem">English</a>
-            <a href="/rus/" role="menuitem" aria-current="page">Русский</a>
-          </div>
-        </div>
-      </nav>
-    </div>
-  </div>
-
-  <div class="wrap">
-    <main>
-      <section class="sect" id="about">
-        <div class="hero">
-          <div class="hero-logo">
-            <img src="/eddueicon.png" alt="Логотип edDue" />
-          </div>
-          <div class="hero-text">
-            <h1>Календарь для репетиторов — ничего лишнего</h1>
-            <p>
-              edDue — приложение для репетиторов и тренеров, которое делает планирование занятий и учёт доходов удобнее и эффективнее.
-              Управляйте клиентами, занятиями и оплатами в одном месте — быстро и наглядно.
-            </p>
-            <div class="hero-btns">
-              <a class="btn store-badge" href="https://apps.apple.com/in/app/eddue-calendar-for-tutors/id6469512576" rel="noopener">
-                <img src="/appstoreicon.svg" alt="Загрузить в App Store" />
-              </a>
-              <a href="/rus/subscribe.html" class="btn-subscribe">Купить подписку</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="sect" id="features">
-        <h2>Что умеет edDue</h2>
-        <div class="features">
-          <div class="feature"><div class="fx"><div class="emoji">📅</div><div><h3>Назначайте встречи</h3><p>Интуитивный календарь поможет быстро добавить занятия и личные дела.</p></div></div></div>
-          <div class="feature"><div class="fx"><div class="emoji">👥</div><div><h3>Управляйте группами</h3><p>Создавайте группы учеников и отмечайте посещаемость на каждом занятии.</p></div></div></div>
-          <div class="feature"><div class="fx"><div class="emoji">🎟️</div><div><h3>Ведите абонементы</h3><p>Контролируйте длительность абонементов и остаток занятий.</p></div></div></div>
-          <div class="feature"><div class="fx"><div class="emoji">💼</div><div><h3>Отслеживайте баланс</h3><p>Ведите учёт платежей и долгов клиентов в удобной валюте.</p></div></div></div>
-          <div class="feature"><div class="fx"><div class="emoji">📊</div><div><h3>Статистика и отчёты</h3><p>Формируйте отчёты по поступлениям и посещаемости за любой период.</p></div></div></div>
-          <div class="feature"><div class="fx"><div class="emoji">🔄</div><div><h3>Переносите данные</h3><p>Ваша база данных всегда с вами при смене устройства.</p></div></div></div>
-        </div>
-      </section>
-
-      <section class="sect" id="inside">
-        <div class="fullshot">
-          <img src="/fullscreenrus.png" alt="Полный вид edDue" loading="lazy" />
-        </div>
-      </section>
-
-      <section class="sect" id="contact-news">
-        <h2>Обратная связь</h2>
-        <p>
-          Последние новости: <a href="https://t.me/eddueapp" rel="noopener" style="text-decoration:underline">канал в Telegram</a>
-          &nbsp;•&nbsp;
-          Почта для связи: <a href="mailto:eddue.app@gmail.com" style="text-decoration:underline">eddue.app@gmail.com</a>
-        </p>
-      </section>
-    </main>
-
-    <footer>
-      <div>© <span id="y"></span> edDue</div>
-      <div><a href="/rus/terms.html">Условия и конфиденциальность</a></div>
-    </footer>
-  </div>
-
+<body class="home">
+<header><div class="shell"><a class="logo" href="/rus/"><img width="38" height="38" src="/eddueicon.png" alt="">edDue</a>
+<nav><a href="#features">Возможности</a><a href="/rus/instructions.html">Инструкция</a><a href="/rus/subscribe.html">Тарифы</a><a href="#contact-news">Контакты</a></nav>
+<a class="language" href="/">EN</a><a class="download" href="https://apps.apple.com/app/id6469512576">Скачать ↗</a></div></header>
+<main class="shell">
+<section id="about">
+<div class="copy">
+<div class="kicker"><i></i>Для iPhone</div>
+<h1>Расписание<br>и оплаты<br><em>репетитора</em></h1>
+<p>edDue — календарь для репетиторов и тренеров. Планируйте занятия, отмечайте оплаты и смотрите, сколько уроков осталось у каждого ученика.</p>
+<div class="actions"><a class="cta" href="https://apps.apple.com/app/id6469512576"><svg width="22" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17 0c0 3-2.1 5.3-5 5.5C12 3 14.2.3 17 0M21 8c-5 3-3.4 8.3.6 9.5-1.6 4-3.5 6.5-5.7 6.3-1.5 0-2.2-1-4-1s-2.6 1-4 1C4 23.8.4 15 2 10.1 3.2 6.7 6.6 5 9.6 6.2c2.8 1.1 2.4.7 5.1-.1 2.4-.8 4.7-.1 6.3 1.9"/></svg>Скачать в App Store</a><a href="/rus/subscribe.html">Тарифы PRO →</a></div>
+<small>Бесплатная загрузка · Есть встроенные покупки</small>
+</div>
+<div class="demo">
+<div class="stage">
+<div class="phone"><img src="/screenshotsrus/2rus.png" alt="edDue — Расписание" fetchpriority="high">
+<img src="/screenshotsrus/1rus.png" alt="edDue — Ученики" hidden loading="lazy">
+<img src="/screenshotsrus/3rus.png" alt="edDue — Группы" hidden loading="lazy">
+<img src="/screenshotsrus/4rus.png" alt="edDue — Статистика" hidden loading="lazy">
+<img src="/screenshotsrus/6rus.png" alt="edDue — Абонементы" hidden loading="lazy">
+</div>
+<div class="float payment"><b>✓</b><div>Оплата учтена<strong>+ 1 500 ₽</strong></div></div>
+<div class="float pack">Абонемент<strong>Осталось 6 из 8</strong><div></div></div>
+</div>
+<div class="tabs" role="group" aria-label="Экраны приложения"><button aria-pressed="true">Расписание</button><button aria-pressed="false">Ученики</button><button aria-pressed="false">Группы</button><button aria-pressed="false">Статистика</button><button aria-pressed="false">Абонементы</button></div>
+</div>
+</section>
+<section id="features"><h2>От первого занятия до отчёта</h2><div class="cards"><article><small>01</small><h3>Составьте расписание</h3><p>Укажите время, длительность и повторы занятия. Добавьте личные дела, чтобы видеть свободные окна в календаре.</p><a href="/rus/instructions.html#add-lesson">Как это сделать →</a></article>
+<article><small>02</small><h3>Проверьте, кто должен</h3><p>Внесите оплату прямо из занятия. В карточке ученика вы увидите новый баланс в его валюте.</p><a href="/rus/instructions.html#add-payment">Как это сделать →</a></article>
+<article><small>03</small><h3>Следите за абонементами</h3><p>Перед следующим занятием проверьте, сколько встреч осталось и когда закончится срок абонемента.</p><a href="/rus/instructions.html#add-subscription">Как это сделать →</a></article>
+<article><small>04</small><h3>Отметьте посещаемость</h3><p>Создайте группу один раз. На каждом занятии выбирайте из списка тех, кто пришёл.</p><a href="/rus/instructions.html#group-lesson">Как это сделать →</a></article>
+<article><small>05</small><h3>Посчитайте доход</h3><p>Сравните поступления и расходы за выбранный период или посмотрите статистику по одному ученику.</p><a href="/rus/instructions.html#quick-stats">Как это сделать →</a></article>
+<article><small>06</small><h3>Отправьте отчёт родителям</h3><p>Покажите, из чего сложился баланс. Отправьте список занятий и платежей через мессенджер или почту.</p><a href="/rus/instructions.html#client-report">Как это сделать →</a></article>
+</div></section>
+<section class="pro"><h2>Больше учеников с edDue PRO</h2><p>Ведите любое количество учеников и открывайте полную статистику доходов и расходов.</p><p><strong>249 ₽ за месяц или 2 199 ₽ за год</strong><br>Через ЮKassa без автопродления</p><a class="cta" href="/rus/subscribe.html">Выбрать тариф →</a></section>
+<section id="faq"><h2>Частые вопросы</h2>
+<details><summary>Как учитывается оплата, если есть долг?</summary><p>Даже если вы внесли деньги из карточки сегодняшнего занятия, edDue сначала зачтёт их в счёт самого раннего неоплаченного урока. В отчёте по ученику можно проверить, какие занятия ещё не оплачены.</p></details>
+<details><summary>Кому подходит edDue?</summary><p>Репетиторам, частным преподавателям и тренерам, которые проводят индивидуальные или групповые занятия и ведут расчёты с каждым учеником.</p></details>
+<details><summary>Сколько стоит edDue?</summary><p>Скачать приложение можно бесплатно. На сайте подписка PRO стоит 249 ₽ за месяц или 2 199 ₽ за год. При оплате через ЮKassa автопродления нет.</p></details>
+<details><summary>Есть ли версия для Android?</summary><p>Сейчас edDue доступен только на iPhone. Версии для Android пока нет.</p></details>
+<details><summary>Как учитывать предоплаченные занятия?</summary><p>В карточке ученика добавьте абонемент, укажите количество занятий и срок действия. При создании занятия проверьте, что выбран нужный абонемент.</p></details>
+<details><summary>Как перенести данные на новый iPhone?</summary><p>В edDue есть функция переноса базы данных. Воспользуйтесь ею при смене телефона, пока у вас есть доступ к старому устройству.</p></details>
+</section>
+</main>
+<footer id="contact-news" class="shell"><strong>© edDue</strong><a href="mailto:eddue.app@gmail.com">eddue.app@gmail.com</a><a href="https://t.me/eddueapp">Telegram</a><a href="/rus/instructions.html">Инструкция</a><a href="/rus/subscribe.html">Тарифы</a><a href="/rus/terms.html">Условия и конфиденциальность</a></footer>
 <script>
-  document.getElementById('y').textContent=new Date().getFullYear();
-  const lang = document.getElementById('lang'); const btn = lang.querySelector('.lang-btn');
-  btn.addEventListener('click', (e)=>{ e.stopPropagation(); const open = lang.getAttribute('data-open')==='true'; lang.setAttribute('data-open', String(!open)); btn.setAttribute('aria-expanded', String(!open)); });
-  document.addEventListener('click', ()=>{ lang.setAttribute('data-open','false'); btn.setAttribute('aria-expanded','false'); });
-  document.addEventListener('keydown', (e)=>{ if(e.key==='Escape'){ lang.setAttribute('data-open','false'); btn.setAttribute('aria-expanded','false'); }});
+const buttons = document.querySelectorAll('.tabs button');
+const screens = document.querySelectorAll('.phone img');
+buttons.forEach((button,index) => button.onclick = () => {
+  buttons.forEach((tab,j) => {
+    tab.setAttribute('aria-pressed',j===index);
+    screens[j].hidden = j!==index;
+  });
+});
 </script>
-
 <script src="/cookie-notice.js"></script>
-  
-</body>
-</html>
+</body></html>
